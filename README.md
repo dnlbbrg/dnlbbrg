@@ -9,9 +9,9 @@
 
 <!-- VIDEOS:START -->
 <p><a href="https://alles-automatisch.de/videos/mealie-atelier-home-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="img/videos/mealie-atelier-home-assistant-dark.svg"><img src="img/videos/mealie-atelier-home-assistant-light.svg" alt="Video vom 09.12.2026: Mealie Atelier in Home Assistant einrichten: Anleitung" width="412"></picture></a>
+<a href="https://alles-automatisch.de/videos/aqara-fp300-fp400-vergleich"><picture><source media="(prefers-color-scheme: dark)" srcset="img/videos/aqara-fp300-fp400-vergleich-dark.svg"><img src="img/videos/aqara-fp300-fp400-vergleich-light.svg" alt="Video vom 09.12.2026: Aqara FP300 vs FP400: Präsenzsensor für Home Assistant" width="412"></picture></a>
 <a href="https://alles-automatisch.de/videos/ask-question-rueckfragen"><picture><source media="(prefers-color-scheme: dark)" srcset="img/videos/ask-question-rueckfragen-dark.svg"><img src="img/videos/ask-question-rueckfragen-light.svg" alt="Video vom 06.12.2026: Home Assistant Rückfragen mit ask_question einrichten" width="412"></picture></a>
-<a href="https://alles-automatisch.de/videos/grafit-cards-dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="img/videos/grafit-cards-dashboard-dark.svg"><img src="img/videos/grafit-cards-dashboard-light.svg" alt="Video vom 02.12.2026: Grafit Cards: Home Assistant Dashboard ohne YAML bauen" width="412"></picture></a>
-<a href="https://alles-automatisch.de/videos/music-assistant-playlisten-fehlen"><picture><source media="(prefers-color-scheme: dark)" srcset="img/videos/music-assistant-playlisten-fehlen-dark.svg"><img src="img/videos/music-assistant-playlisten-fehlen-light.svg" alt="Video vom 29.11.2026: Music Assistant Spotify: Fehlende Playlisten beheben" width="412"></picture></a></p>
+<a href="https://alles-automatisch.de/videos/grafit-cards-dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="img/videos/grafit-cards-dashboard-dark.svg"><img src="img/videos/grafit-cards-dashboard-light.svg" alt="Video vom 02.12.2026: Grafit Cards: Home Assistant Dashboard ohne YAML bauen" width="412"></picture></a></p>
 <!-- VIDEOS:END -->
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="img/section-more-dark.svg"><img src="img/section-more-light.svg" alt="Weitere Projekte" width="100%"></picture></p>
